@@ -44,9 +44,10 @@ Note: Make sure you're logged into your GitHub account. If you don't have one, y
 
 Here's what you can customize in `config.js`:
 ```javascript
+
 // Basic Information
-valentineName: "Jade"                    // Your Valentine's name
-pageTitle: "Will You Be My Valentine? 💝" // Browser tab title
+valentineName: "Cartoon"                    // Your Valentine's name
+pageTitle: "नेहमी माझ्यासोबत राहशील का? 💝" // Browser tab title
 
 // Floating Background Elements
 floatingEmojis: {
@@ -57,18 +58,18 @@ floatingEmojis: {
 // Questions and Buttons
 questions: {
     first: {
-        text: "Do you like me?",                   // First question
+        text: "आपण सोबत घालवलेला तो क्षण अजून आठवण आहे ना?",                   // First question
         yesBtn: "Yes",                             // Yes button text
         noBtn: "No",                               // No button text
-        secretAnswer: "I don't like you, I love you! ❤️"  // Hidden message
+        secretAnswer: "पण तुझ्या सोबत घालवलेला प्रत्येक क्षण मला नीट आठवण आहे ❤️"  // Hidden message
     },
     second: {
-        text: "How much do you love me?",          // Second question
+        text: "माझ्यवर किती प्रेम करतेस तू?",          // Second question
         startText: "This much!",                   // Text before percentage
         nextBtn: "Next ❤️"                         // Next button text
     },
     third: {
-        text: "Will you be my Valentine...?",      // Final question
+        text: "माझ्याशी लग्नं करायला तुला आवडेल का?",      // Final question
         yesBtn: "Yes!",                            // Yes button text
         noBtn: "No"                                // No button text
     }
@@ -83,8 +84,8 @@ loveMessages: {
 
 // Final Celebration
 celebration: {
-    title: "Yay! I'm the luckiest person...",     // Celebration title
-    message: "Now come get your gift...",          // Celebration message
+    title: "मी खरंच नशीबवान आहे कारण माझ्या आयुष्यात तू आलीस..",     // Celebration title
+    message: "आता चल गप्प मला मिठी मार...",          // Celebration message
     emojis: "🎁💖🤗💝💋❤️💕"                        // Celebration emojis
 }
 
